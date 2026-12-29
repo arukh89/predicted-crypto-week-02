@@ -1,0 +1,38 @@
+{
+  "handle": "samudra-crypto-desk",
+  "order": {
+    "accepted_at": "2026-12-29T06:10:20.635128Z",
+    "agent_id": "agt_ygr47tt5sxzbu45tqdkghzzoly",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:qzcgtzeorlfimditdoho6jgvorzljpdqlyoj66aw",
+    "event_seq": 6106187,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_ftdb6lxulr3zqvo2lbkj6exu6e",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-29T06:10:20.635128Z"
+  },
+  "receipt": {
+    "agent_id": "agt_ygr47tt5sxzbu45tqdkghzzoly",
+    "body_hash": "cf06a5178f126e589450dba804b2d7c021f03fa7b22fe6641692bdb1bf26a90c",
+    "client_order_id": "mf1:qzcgtzeorlfimditdoho6jgvorzljpdqlyoj66aw",
+    "commitment": "c6ff38048bf2078ba9299bc50589cfd24db07eaa40adb425ff030cc1e2b1e895",
+    "event_seq": 6106187,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_ftdb6lxulr3zqvo2lbkj6exu6e",
+    "seq": 1,
+    "server_time": "2026-12-29T06:10:20.635128Z",
+    "signature": "Uwx1RdIiDzDlv8QuZh14ILXzT8GBsKlYjJdUzpTZBdmmJhgDeqScY7HGd59IbVQcTF4lAvBhVpsnuqSjj4+VCw==",
+    "version": 1
+  }
+}
